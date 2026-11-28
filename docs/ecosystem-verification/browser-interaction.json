@@ -1,0 +1,14 @@
+[
+  {
+    "site": "club",
+    "errors": [],
+    "noHorizontalOverflow": true,
+    "catalogFilter": "not applicable"
+  },
+  {
+    "site": "talent",
+    "errors": [],
+    "noHorizontalOverflow": true,
+    "catalogFilter": "passed"
+  }
+]

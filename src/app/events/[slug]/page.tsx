@@ -1,3 +1,5 @@
+import { serializeSchema } from "@/lib/ecosystem";
+import { EcosystemContext } from "@/components/ecosystem";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { PageHero } from "@/components/ui";
@@ -59,6 +61,7 @@ export default async function EventDetail({
   const structured = {
     "@context": "https://schema.org",
     "@type": "Event",
+    "@id": `${siteUrl}/events/${event.slug}#event`,
     name: event.title,
     description: event.summary,
     startDate: event.starts_at,
@@ -85,7 +88,7 @@ export default async function EventDetail({
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(structured).replaceAll("<", "\u003c"),
+          __html: serializeSchema(structured),
         }}
       />
       <PageHero
@@ -155,6 +158,7 @@ export default async function EventDetail({
           />
         </aside>
       </section>
+      <EcosystemContext />
     </>
   );
 }

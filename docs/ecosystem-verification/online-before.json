@@ -1,0 +1,154 @@
+{
+  "checkedAt": "2026-11-27T16:33:05.941932+00:00",
+  "results": [
+    {
+      "url": "https://fdechina.ai/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "size": 129726,
+      "preview": "",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai"
+      ]
+    },
+    {
+      "url": "https://fdechina.ai/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "size": 176,
+      "preview": "User-Agent: *\nAllow: /\nAllow: /knowledge/\nAllow: /cases/\nAllow: /skills/\nDisallow: /api/\nDisallow: /admin/\n\nHost: https://fdechina.ai/\nSitemap: https:",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai"
+      ]
+    },
+    {
+      "url": "https://fdechina.ai/sitemap.xml",
+      "status": 200,
+      "type": "application/xml",
+      "size": 50309,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://fdechina.ai/</loc>\n<changefreq>",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai"
+      ]
+    },
+    {
+      "url": "https://fdechina.ai/llms.txt",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://fdeopen.com/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "size": 104856,
+      "preview": "",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai",
+        "fdeopen.com",
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://fdeopen.com/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "size": 212,
+      "preview": "User-Agent: *\nAllow: /\nDisallow: /admin\nDisallow: /dashboard\nDisallow: /api/\nDisallow: /login\nDisallow: /auth/\nDisallow: /submit\nDisallow: /search\nDis",
+      "ecosystemDomainsPresent": [
+        "fdeopen.com"
+      ]
+    },
+    {
+      "url": "https://fdeopen.com/sitemap.xml",
+      "status": 200,
+      "type": "application/xml",
+      "size": 16697,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://fdeopen.com</loc>\n</url>\n<url>\n",
+      "ecosystemDomainsPresent": [
+        "fdeopen.com"
+      ]
+    },
+    {
+      "url": "https://fdeopen.com/llms.txt",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "size": 23173,
+      "preview": "<!DOCTYPE html><html lang=\"zh-CN\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"/><link rel=\"stylesh",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai",
+        "fdeopen.com",
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://fdeclub.net/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "size": 73203,
+      "preview": "",
+      "ecosystemDomainsPresent": [
+        "fdechina.ai",
+        "fdeopen.com",
+        "fdeclub.net",
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://fdeclub.net/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "size": 132,
+      "preview": "User-Agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /login\nDisallow: /auth/\n\nSitemap: https://fdeclub.net/sitemap.xml\n",
+      "ecosystemDomainsPresent": [
+        "fdeclub.net"
+      ]
+    },
+    {
+      "url": "https://fdeclub.net/sitemap.xml",
+      "status": 200,
+      "type": "application/xml",
+      "size": 1889,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://fdeclub.net</loc>\n<changefreq>d",
+      "ecosystemDomainsPresent": [
+        "fdeclub.net"
+      ]
+    },
+    {
+      "url": "https://fdeclub.net/llms.txt",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "url": "https://51fde.net/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "size": 99732,
+      "preview": "",
+      "ecosystemDomainsPresent": [
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://51fde.net/robots.txt",
+      "status": 200,
+      "type": "text/plain",
+      "size": 212,
+      "preview": "User-Agent: *\nAllow: /\nDisallow: /workspace\nDisallow: /ops\nDisallow: /api/\nDisallow: /growth\nDisallow: /manage\nDisallow: /assessment/\nDisallow: /portf",
+      "ecosystemDomainsPresent": [
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://51fde.net/sitemap.xml",
+      "status": 200,
+      "type": "application/xml",
+      "size": 8397,
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://51fde.net/roadmap/developer</lo",
+      "ecosystemDomainsPresent": [
+        "51fde.net"
+      ]
+    },
+    {
+      "url": "https://51fde.net/llms.txt",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ]
+}

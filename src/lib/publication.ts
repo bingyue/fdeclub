@@ -1,17 +1,17 @@
+import { ecosystem } from "./ecosystem";
 // Publication facts and author biography checked against the publisher on 2026-11-20.
 // Shared locally by the homepage, book page and about page.
 export const publication = {
-  title: "FDE前线部署工程师",
-  subtitle: "企业AI转型与智能体工程化交付",
-  author: "邴越",
-  publisher: "清华大学出版社",
-  isbn: "9787302729556",
-  publishedAt: "2026-11-01",
+  title: ecosystem.book.title,
+  subtitle: ecosystem.book.subtitle,
+  author: ecosystem.book.author,
+  publisher: ecosystem.book.publisher,
+  isbn: ecosystem.book.isbn,
+  publishedAt: ecosystem.book.publishedAt,
   publicationLabel: "2026 年 11 月",
   cover: "/books/fde-frontline-cover.png",
   portrait: "/books/bingyue-portrait.png",
-  publisherUrl:
-    "https://www.tup.tsinghua.edu.cn/booksCenter/book_11842501.html",
+  publisherUrl: ecosystem.book.publisherUrl,
   description:
     "围绕企业AI从试点走向生产的过程，梳理FDE的角色与能力，串联业务调研、PoC验证、知识工程、智能体开发及评测交付，并结合制造业、电商与出海场景展开讨论。",
   topics: ["业务调研与价值验证", "知识工程与智能体", "评测治理与生产交付"],

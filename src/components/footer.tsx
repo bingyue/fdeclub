@@ -1,3 +1,4 @@
+import { sites, siteConfig } from "@/lib/ecosystem";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Brand } from "./header";
@@ -8,11 +9,7 @@ export function Footer() {
         <div className="footer-grid">
           <div>
             <Brand />
-            <p className="footer-intro">
-              连接真实需求，汇聚实战力量。
-              <br />
-              让企业AI转型，在每一座城市真实发生。
-            </p>
+            <p className="footer-intro">{siteConfig("club").description}</p>
             <span className="footer-signal">
               <i /> BUILDING TOGETHER, LOCALLY.
             </span>
@@ -46,18 +43,15 @@ export function Footer() {
             ))}
           </div>
           <div>
-            <h3>FDE 品牌生态</h3>
-            {[
-              ["https://fdeopen.com", "FDEOpen", "产业媒体"],
-              ["https://fdechina.ai", "FDEChina", "专业社区"],
-              ["https://51fde.net", "51FDE", "项目协作"],
-            ].map(([url, name, note]) => (
-              <a href={url} target="_blank" rel="noopener noreferrer" key={url}>
-                {name}
-                <small>{note}</small>
+            <h3>FDE生态矩阵</h3>
+            {sites.map((site) => (
+              <a href={site.url + "/"} key={site.url}>
+                {site.name}
+                <small>{site.role}</small>
                 <ArrowUpRight size={13} />
               </a>
             ))}
+            <Link href="/ecosystem">生态分工与品牌资料</Link>
           </div>
         </div>
         <div className="footer-bottom">

@@ -1,3 +1,5 @@
+import { EcosystemContext } from "@/components/ecosystem";
+import { bookId, founderId } from "@/lib/ecosystem";
 import { AuthorProfile, BookFeature } from "@/components/publication";
 import { SectionHeading, JoinCTA } from "@/components/ui";
 import { publication as book } from "@/lib/publication";
@@ -14,7 +16,7 @@ export default function BookPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Book",
-    "@id": `${siteUrl}/book#publication`,
+    "@id": bookId,
     name: `${book.title}：${book.subtitle}`,
     url: `${siteUrl}/book`,
     isbn: book.isbn,
@@ -26,7 +28,7 @@ export default function BookPage() {
     publisher: { "@type": "Organization", name: book.publisher },
     author: {
       "@type": "Person",
-      "@id": `${siteUrl}/about#author`,
+      "@id": founderId,
       name: book.author,
       url: `${siteUrl}/about#author`,
       image: `${siteUrl}${book.portrait}`,
@@ -69,6 +71,7 @@ export default function BookPage() {
       </section>
       <AuthorProfile />
       <JoinCTA />
+      <EcosystemContext />
     </>
   );
 }

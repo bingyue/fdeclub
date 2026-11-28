@@ -1,21 +1,25 @@
+import { brandGraph, serializeSchema, siteConfig } from "@/lib/ecosystem";
 import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { Motion } from "@/components/motion";
-import { siteUrl } from "@/lib/seo";
+import { siteUrl, isSearchIndexable } from "@/lib/seo";
 import "./globals.css";
 import "./motion.css";
 import "./theme.css";
+const brandSite = siteConfig("club");
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "FDE Club｜让企业AI转型，在每一座城市真实发生",
+    default: brandSite.title,
     template: "%s｜FDE Club",
   },
-  description:
-    "FDE前线产业共创俱乐部，连接企业AI需求、实战专家、城市伙伴与产业资源。",
-  alternates: { canonical: "/" },
+  description: brandSite.description,
+  keywords: brandSite.keywords,
+  robots: { index: isSearchIndexable(), follow: isSearchIndexable() },
   openGraph: {
+    title: brandSite.title,
+    description: brandSite.description,
     type: "website",
     locale: "zh_CN",
     siteName: "FDE Club",
@@ -36,6 +40,10 @@ export default function RootLayout({
   return (
     <html lang="zh-CN" data-scroll-behavior="smooth">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: serializeSchema(brandGraph()) }}
+        />
         <a className="skip-link" href="#main-content">
           跳到主要内容
         </a>

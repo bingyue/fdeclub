@@ -1,0 +1,99 @@
+▲ Next.js 16.3.5 (webpack)
+- Environments: .env.local
+✓ Running next.config.ts took 58ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.9s
+  Running TypeScript ...
+  Finished TypeScript in 1792ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/39) ...
+  Generating static pages using 9 workers (9/39) 
+  Generating static pages using 9 workers (19/39) 
+  Generating static pages using 9 workers (29/39) 
+✓ Generating static pages using 9 workers (39/39) in 306ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)
+┌ ƒ /
+├ ○ /_not-found
+├ ƒ /.well-known/fde-ecosystem.json
+├ ○ /about
+├ ƒ /admin
+├ ƒ /admin/login
+├ ƒ /admin/needs
+├ ƒ /admin/needs/[id]
+├ ƒ /admin/questions
+├ ƒ /admin/settings
+├ ƒ /api/account
+├ ƒ /api/admin/audits
+├ ƒ /api/admin/auth
+├ ƒ /api/admin/export
+├ ƒ /api/admin/needs
+├ ƒ /api/admin/needs/[id]
+├ ƒ /api/admin/questions
+├ ƒ /api/career/[action]
+├ ƒ /api/catalog
+├ ƒ /api/health
+├ ƒ /api/operations
+├ ƒ /api/public/needs
+├ ƒ /api/sessions
+├ ƒ /api/sessions/[id]
+├ ƒ /api/sessions/[id]/answers
+├ ƒ /api/sessions/[id]/appointments
+├ ƒ /api/sessions/[id]/handoff
+├ ƒ /api/sessions/[id]/publication
+├ ƒ /api/uploads
+├ ƒ /api/uploads/[id]
+├ ƒ /api/workspace
+├ ƒ /assessment
+├ ƒ /assessment/[id]
+├ ƒ /auth
+├ ƒ /cases
+├ ƒ /cases/[slug]
+├ ƒ /consult
+├ ƒ /courses
+├ ƒ /courses/[id]
+├ ○ /demand-hall
+├ ƒ /diagnose
+├ ○ /ecosystem
+├ ƒ /enterprise
+├ ○ /frontline
+├   /frontline/[slug]
+│ ├ ● /frontline/business-first-ai-pilot
+│ ├ ● /frontline/ai-project-readiness-observation
+│ └ ● /frontline/delivery-review-clinic
+├ ƒ /growth
+├ ○ /icon.svg
+├ ƒ /jobs
+├ ƒ /jobs/[slug]
+├ ƒ /knowledge
+├ ƒ /knowledge/[slug]
+├ ƒ /llms.txt
+├ ƒ /manage
+├ ƒ /ops
+├ ƒ /ops/login
+├ ƒ /portfolio/[id]
+├ ○ /privacy
+├ ƒ /projects
+├ ƒ /projects/[slug]
+├ ○ /publish
+├ ƒ /reports/[id]
+├ ƒ /resources
+├ ○ /roadmap
+├ ƒ /roadmap/[persona]
+├ ƒ /robots.txt
+├ ƒ /scenarios/[id]
+├ ƒ /search
+├ ƒ /sitemap.xml
+├ ○ /talent/join
+├ ƒ /talents
+├ ƒ /talents/[slug]
+└ ƒ /workspace
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

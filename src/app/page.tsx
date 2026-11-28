@@ -1,3 +1,5 @@
+import { siteConfig } from "@/lib/ecosystem";
+import { EcosystemMatrix } from "@/components/ecosystem";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -18,12 +20,12 @@ import {
 } from "@/components/ui";
 import { CityCard, EventCard } from "@/components/listings";
 import { getCities, getEvents, getHomeSettings } from "@/lib/data";
-import { metadata as makeMetadata } from "@/lib/seo";
-export const metadata = makeMetadata(
-  "让企业AI转型，在每一座城市真实发生",
-  "连接企业需求、FDE实战专家、城市共建伙伴和产业资源。申请城市共建、提交企业AI需求，发起产业合作。",
-  "/",
-);
+
+export const metadata = {
+  title: { absolute: siteConfig("club").title },
+  description: siteConfig("club").description,
+  alternates: { canonical: "/" },
+};
 export const revalidate = 60;
 export default async function Home() {
   const [cities, events, settings] = await Promise.all([
@@ -50,7 +52,7 @@ export default async function Home() {
             </span>
             <h1 className="kinetic-title">
               <span className="title-line">
-                <span>让企业AI转型，</span>
+                <span>让FDE专业交流，</span>
               </span>
               <span className="title-line">
                 <span>在每一座城市</span>
@@ -61,7 +63,7 @@ export default async function Home() {
                 </em>
               </span>
             </h1>
-            <p>{settings.description}</p>
+            <p>{siteConfig("club").description}</p>
             <div className="hero-actions">
               <ButtonLink href="/cities#apply">申请城市共建</ButtonLink>
               <ButtonLink href="/enterprise" secondary>
@@ -259,6 +261,7 @@ export default async function Home() {
         </section>
       )}
       <BookFeature />
+      <EcosystemMatrix />
       <JoinCTA />
     </div>
   );

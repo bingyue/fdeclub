@@ -1,3 +1,4 @@
+import { EcosystemContext } from "@/components/ecosystem";
 import { PageHero, ButtonLink, SectionHeading } from "@/components/ui";
 import { ApplicationForm } from "@/components/application-form";
 import { metadata as meta } from "@/lib/seo";
@@ -46,6 +47,7 @@ export default function Experts() {
       <section className="section wrap form-wrap">
         <ApplicationForm kind="expert" />
       </section>
+      <EcosystemContext />
     </>
   );
 }

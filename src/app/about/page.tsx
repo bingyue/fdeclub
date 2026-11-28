@@ -1,3 +1,4 @@
+import { ecosystem, siteConfig, sites } from "@/lib/ecosystem";
 import { PageHero, SectionHeading, JoinCTA } from "@/components/ui";
 import { AuthorProfile } from "@/components/publication";
 import Link from "next/link";
@@ -5,7 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { metadata as meta } from "@/lib/seo";
 export const metadata = meta(
   "关于FDE Club",
-  "了解FDE前线产业共创俱乐部的定位、品牌矩阵，以及《FDE前线部署工程师》作者邴越的实践背景。",
+  siteConfig("club").description,
   "/about",
 );
 export default function About() {
@@ -14,7 +15,7 @@ export default function About() {
       <PageHero
         eyebrow="ABOUT FDE CLUB"
         title="连接人与产业，让AI走进真实世界。"
-        description="FDE Club｜FDE前线产业共创俱乐部，是面向企业、专家、城市共建伙伴与产业机构的业务入口。我们关注有明确需求、务实分工与可验证价值的合作。"
+        description={siteConfig("club").description}
       />
       <section className="section wrap">
         <div className="manifesto reveal">
@@ -24,9 +25,7 @@ export default function About() {
             <br />
             发生在业务现场。
           </h2>
-          <p>
-            技术创造可能，实践创造价值。我们希望在每一座城市连接理解业务的人、擅长技术的人和愿意组织资源的人，从具体问题开始，让产业共创持续发生。
-          </p>
+          <p>{ecosystem.brand.positioning}</p>
         </div>
       </section>
       <AuthorProfile />
@@ -37,32 +36,7 @@ export default function About() {
             title="各有专注，彼此连接"
           />
           <div className="grid-4">
-            {[
-              [
-                "https://fdeopen.com",
-                "FDEOpen.com",
-                "产业媒体",
-                "行业资讯、研究与深度内容",
-              ],
-              [
-                "https://fdechina.ai",
-                "FDEChina.ai",
-                "专业社区",
-                "学习资源、知识与方法论",
-              ],
-              [
-                "https://fdeclub.net",
-                "FDEClub.net",
-                "产业共创",
-                "会员、城市、活动与合作入口",
-              ],
-              [
-                "https://51fde.net",
-                "51FDE.net",
-                "项目协作",
-                "人才对接、项目交付与协同",
-              ],
-            ].map(([href, domain, name, desc]) => (
+            {sites.map(({ url: href, domain, name, role: desc }) => (
               <a
                 href={href}
                 key={domain}

@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
-import { siteUrl } from "@/lib/seo";
+import { siteUrl, isSearchIndexable } from "@/lib/seo";
 import { getCities, getEvents } from "@/lib/data";
-export const revalidate = 3600;
+export const dynamic = "force-dynamic";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  if (!isSearchIndexable()) return [];
   const [cities, events] = await Promise.all([getCities(), getEvents()]);
   return [
     "",
@@ -13,6 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/partners",
     "/experts",
     "/about",
+    "/ecosystem",
     "/book",
     "/privacy",
     "/terms",

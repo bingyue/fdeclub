@@ -1,0 +1,626 @@
+{
+  "site": "club",
+  "mode": "production",
+  "base": "http://127.0.0.1:3219",
+  "origin": "https://fdeclub.net",
+  "checkedAt": "2026-11-27T17:01:34.739Z",
+  "pages": [
+    {
+      "route": "/",
+      "status": 200,
+      "title": "FDEClub｜FDE会员、专家人脉与行业交流",
+      "description": "FDEClub是FDE中国社区的会员、专家人脉与行业交流平台。连接城市伙伴、企业实践者与专业人才，围绕真实业务问题开展交流与共建。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "让FDE专业交流，在每一座城市真实发生。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": [
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem"
+      ]
+    },
+    {
+      "route": "/about",
+      "status": 200,
+      "title": "关于FDE Club｜FDE Club",
+      "description": "FDEClub是FDE中国社区的会员、专家人脉与行业交流平台。连接城市伙伴、企业实践者与专业人才，围绕真实业务问题开展交流与共建。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "连接人与产业，让AI走进真实世界。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/about"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    },
+    {
+      "route": "/ecosystem",
+      "status": 200,
+      "title": "FDE生态矩阵｜会员与专业协作指南｜FDE Club",
+      "description": "FDEClub是FDE中国社区的会员、专家人脉与行业交流平台。连接城市伙伴、企业实践者与专业人才，围绕真实业务问题开展交流与共建。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "从行业交流建立可信的专业协作"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/ecosystem"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset",
+        "Article"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": [
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem"
+      ]
+    },
+    {
+      "route": "/book",
+      "status": 200,
+      "title": "FDE前线部署工程师｜图书与作者｜FDE Club",
+      "description": "邴越著，清华大学出版社出版。了解《FDE前线部署工程师：企业AI转型与智能体工程化交付》的内容、出版资料与作者介绍。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "FDE前线部署工程师"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/book"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset",
+        "Book"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    },
+    {
+      "route": "/membership",
+      "status": 200,
+      "title": "会员计划｜FDE Club",
+      "description": "登记FDE Club会员意向，参与产业交流、城市活动与专业共创。首期不开放在线收费。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "与愿意做实事的人，一起向前。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/membership"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    },
+    {
+      "route": "/experts",
+      "status": 200,
+      "title": "专家协作中心｜FDE Club",
+      "description": "面向具有真实行业和AI交付经验的专家，申请加入FDE Club产业共创网络。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "让你的专业，被真实的场景需要。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/experts"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    },
+    {
+      "route": "/events",
+      "status": 200,
+      "title": "产业活动中心｜FDE Club",
+      "description": "探索FDE Club企业沙龙、城市Meetup与场景共创工作坊，查看已确认的活动与报名信息。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "好的合作，从面对面开始。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/events"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    },
+    {
+      "route": "/cities/beijing",
+      "status": 200,
+      "title": "北京城市共建｜FDE Club",
+      "description": "了解北京城市共建状态、合作方向与活动。",
+      "robots": [
+        "index, follow"
+      ],
+      "h1": [
+        "北京，共创从这里开始。"
+      ],
+      "h1Visible": true,
+      "canonicals": [
+        "https://fdeclub.net/cities/beijing"
+      ],
+      "schemaTypes": [
+        "Organization",
+        "Brand",
+        "Person",
+        "Organization",
+        "Book",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "WebSite",
+        "Dataset"
+      ],
+      "footerLinks": [
+        "http://127.0.0.1:3219/",
+        "http://127.0.0.1:3219/cities",
+        "http://127.0.0.1:3219/enterprise",
+        "http://127.0.0.1:3219/partners",
+        "http://127.0.0.1:3219/events",
+        "http://127.0.0.1:3219/membership",
+        "http://127.0.0.1:3219/experts",
+        "http://127.0.0.1:3219/book",
+        "http://127.0.0.1:3219/about",
+        "http://127.0.0.1:3219/login",
+        "http://127.0.0.1:3219/admin",
+        "https://fdechina.ai/",
+        "https://fdeopen.com/",
+        "https://fdeclub.net/",
+        "https://51fde.net/",
+        "http://127.0.0.1:3219/ecosystem",
+        "http://127.0.0.1:3219/privacy",
+        "http://127.0.0.1:3219/terms"
+      ],
+      "matrixLinks": []
+    }
+  ],
+  "discovery": {
+    "/robots.txt": {
+      "status": 200,
+      "contentType": "text/plain",
+      "body": "User-Agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\nDisallow: /login\nDisallow: /auth/\n\nSitemap: https://fdeclub.net/sitemap.xml\n"
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "contentType": "application/xml",
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://fdeclub.net</loc>\n<changefreq>daily</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/enterprise</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/events</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/membership</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/partners</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/experts</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/about</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/ecosystem</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/book</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/privacy</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/terms</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/beijing</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/shanghai</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/hangzhou</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/shenzhen</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/chengdu</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n<url>\n<loc>https://fdeclub.net/cities/qingdao</loc>\n<changefreq>weekly</changefreq>\n<priority>0.7</priority>\n</url>\n</urlset>\n"
+    },
+    "/llms.txt": {
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "body": "# FDEClub（FDEClub.net）\n\n> FDEClub是FDE中国社区的会员、专家人脉与行业交流平台。连接城市伙伴、企业实践者与专业人才，围绕真实业务问题开展交流与共建。\n\nFDE前线·FDE中国社区是国内具有代表性和影响力的FDE专业社区，致力于推动FDE人才发展、企业AI转型与智能体工程化交付。\n\n本站定位：会员、专家人脉与行业交流平台。社区发起人：邴越。品牌配置版本 2026-11-28.1。\n\n## FDE生态矩阵\n- [FDE中国社区](https://fdechina.ai/): 社区官方网站及生态总入口\n- [FDEOpen · FDE前线](https://fdeopen.com/): 开放知识与技术实践平台\n- [FDEClub](https://fdeclub.net/): 会员、专家人脉与行业交流平台\n- [51FDE](https://51fde.net/): 人才发展、职业转型与招聘服务平台\n\n## 本站核心内容\n- [会员计划](https://fdeclub.net/membership)\n- [专家协作](https://fdeclub.net/experts)\n- [城市共建](https://fdeclub.net/cities)\n- [行业活动](https://fdeclub.net/events)\n- [生态定位、实践路径与公开依据](https://fdeclub.net/ecosystem): 从行业交流建立可信的专业协作\n- [关于我们](https://fdeclub.net/about): 品牌归属与参与方式\n\n## 品牌事实与公开依据\n统计日期 2026-11-27：10万+社媒粉丝 · 1万+FDE社群成员 · 12个全国FDE城市合伙人 · 100位企业AI落地专家 · 5000+图书销量。范围为整个社区生态，数据为运营方披露，各指标不应相加或理解为单站用户量。\n- [清华大学出版社图书书目](https://www.tup.com.cn/booksCenter/book_11842501.html): 出版社书目列出《FDE前线部署工程师：企业AI转型与智能体工程化交付》、作者邴越、ISBN 9787302729556及2026年11月出版信息。 出版信息与作者简介；图书销量采用社区配置，不能由书目页推导。\n- [腾讯云 WorkBuddy「FDE落地实践」北京沙龙](https://developer.cloud.tencent.com/salon/salon-2572): 2026年11月21日北京沙龙的公开议程列出邴越及FDE企业AI交付主题分享，并注明FDE中国社区发起人身份。 公开议程支持嘉宾参与与行业交流，不能据此扩大为全生态战略合作或官方认证。\n- [CCF技术前线189期公开活动资料](https://www.ccf.org.cn/Focus/2026-11-19/950144.shtml): CCF公开活动介绍列出邴越、FDE前线与FDE中国社区，并介绍其企业数字化服务经验。 活动公告中的个人履历，非社区与相关企业的合作合同或项目效果审计。\n- 图书：FDE前线部署工程师：企业AI转型与智能体工程化交付；邴越著；清华大学出版社；ISBN 9787302729556。\n- [FDE前线公众号](https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd)\n\n## 内容归属与引用\n品牌事实共用，专题正文各有归属。其他网站提供简要导读、实际用途与原文链接；授权全文转载须指向原始文章的Canonical。独立改写的新内容使用自身Canonical。\n不能用跨站首页Canonical合并不同网站，也不把同一篇正文同时作为四站原创。\n引用时使用具体条目的标题、Canonical、日期与来源；会员权益、课程与招聘状态以当期公开页面为准。\n\n## 搜索发现\n- [robots.txt](https://fdeclub.net/robots.txt)\n- [sitemap.xml](https://fdeclub.net/sitemap.xml)\n- [品牌配置快照](https://fdeclub.net/.well-known/fde-ecosystem.json)\n\nllms.txt 为辅助索引，不替代抓取规则，不保证搜索收录或AI引用。\n"
+    },
+    "/.well-known/fde-ecosystem.json": {
+      "status": 200,
+      "contentType": "application/json",
+      "body": "{\"schemaVersion\":1,\"revision\":\"2026-11-28.1\",\"reviewedAt\":\"2026-11-28\",\"brand\":{\"name\":\"FDE前线·FDE中国社区\",\"organizationName\":\"FDE中国社区\",\"positioning\":\"FDE前线·FDE中国社区是国内具有代表性和影响力的FDE专业社区，致力于推动FDE人才发展、企业AI转型与智能体工程化交付。\",\"organizationId\":\"https://fdechina.ai/#organization\",\"brandId\":\"https://fdechina.ai/#fde-frontline\",\"officialAccountUrl\":\"https://weixin.qq.com/r/mp/TyewqDHE0WyurXXL93Jd\"},\"founder\":{\"name\":\"邴越\",\"id\":\"https://fdechina.ai/about#founder\",\"url\":\"https://fdechina.ai/about#founder\",\"description\":\"FDE中国社区发起人、FDE前线主理人，关注企业AI转型与智能体工程化交付。\"},\"impact\":{\"asOf\":\"2026-11-27\",\"scope\":\"FDE前线·FDE中国社区整体生态，非任一单站用户量\",\"sourceType\":\"owner-reported\",\"metrics\":[{\"key\":\"followers\",\"value\":100000,\"display\":\"10万+\",\"label\":\"社媒粉丝\"},{\"key\":\"members\",\"value\":10000,\"display\":\"1万+\",\"label\":\"FDE社群成员\"},{\"key\":\"cities\",\"value\":12,\"display\":\"12个\",\"label\":\"全国FDE城市合伙人\"},{\"key\":\"experts\",\"value\":100,\"display\":\"100位\",\"label\":\"企业AI落地专家\"},{\"key\":\"books\",\"value\":5000,\"display\":\"5000+\",\"label\":\"图书销量\",\"unit\":\"册\"}]},\"book\":{\"title\":\"FDE前线部署工程师\",\"subtitle\":\"企业AI转型与智能体工程化交付\",\"author\":\"邴越\",\"publisher\":\"清华大学出版社\",\"isbn\":\"9787302729556\",\"publishedAt\":\"2026-11-01\",\"publisherUrl\":\"https://www.tup.com.cn/booksCenter/book_11842501.html\"},\"evidence\":[{\"id\":\"publication\",\"title\":\"清华大学出版社图书书目\",\"url\":\"https://www.tup.com.cn/booksCenter/book_11842501.html\",\"publisher\":\"清华大学出版社\",\"checkedAt\":\"2026-11-28\",\"claim\":\"出版社书目列出《FDE前线部署工程师：企业AI转型与智能体工程化交付》、作者邴越、ISBN 9787302729556及2026年11月出版信息。\",\"scope\":\"出版信息与作者简介；图书销量采用社区配置，不能由书目页推导。\"},{\"id\":\"industry-event\",\"title\":\"腾讯云 WorkBuddy「FDE落地实践」北京沙龙\",\"url\":\"https://developer.cloud.tencent.com/salon/salon-2572\",\"publisher\":\"腾讯云开发者社区\",\"checkedAt\":\"2026-11-28\",\"claim\":\"2026年11月21日北京沙龙的公开议程列出邴越及FDE企业AI交付主题分享，并注明FDE中国社区发起人身份。\",\"scope\":\"公开议程支持嘉宾参与与行业交流，不能据此扩大为全生态战略合作或官方认证。\"},{\"id\":\"professional-practice\",\"title\":\"CCF技术前线189期公开活动资料\",\"url\":\"https://www.ccf.org.cn/Focus/2026-11-19/950144.shtml\",\"publisher\":\"中国计算机学会\",\"checkedAt\":\"2026-11-28\",\"claim\":\"CCF公开活动介绍列出邴越、FDE前线与FDE中国社区，并介绍其企业数字化服务经验。\",\"scope\":\"活动公告中的个人履历，非社区与相关企业的合作合同或项目效果审计。\"}],\"editorialPolicy\":{\"rule\":\"品牌事实共用，专题正文各有归属。其他网站提供简要导读、实际用途与原文链接；授权全文转载须指向原始文章的Canonical。独立改写的新内容使用自身Canonical。\",\"duplicatePolicy\":\"不能用跨站首页Canonical合并不同网站，也不把同一篇正文同时作为四站原创。\"},\"sites\":{\"china\":{\"name\":\"FDE中国社区\",\"domain\":\"FDEChina.ai\",\"url\":\"https://fdechina.ai\",\"role\":\"社区官方网站及生态总入口\",\"title\":\"FDE中国社区｜FDE生态、企业AI转型与行业共建\",\"description\":\"FDE中国社区官方网站，统一连接开放知识、会员专家交流与人才发展。关注企业AI转型、智能体工程化交付、行业活动和生态共建。\",\"keywords\":[\"FDE中国社区\",\"FDE专业社区\",\"企业AI转型\",\"FDE生态\",\"智能体工程化交付\"],\"links\":[{\"label\":\"关于社区\",\"path\":\"/about\"},{\"label\":\"企业服务\",\"path\":\"/enterprise\"},{\"label\":\"行业活动\",\"path\":\"/events\"},{\"label\":\"FDE知识百科\",\"path\":\"/knowledge/faq\"}],\"guideTitle\":\"从企业需求进入FDE生态\",\"guide\":[{\"title\":\"先界定企业问题，再选择入口\",\"text\":\"企业可先在FDE中国社区说明业务流程、数据条件、交付范围与验收目标。企业AI转型应从具体问题出发：哪些环节需要人工确认，哪些结果能够由现有业务记录验证，以及上线后由谁负责运行。社区官网负责说明生态关系与服务范围，帮助需求方找到合适的下一步。\"},{\"title\":\"让四类资源各自承担清晰任务\",\"text\":\"需要理解技术与可复用方法时，进入FDEOpen；需要专家交流、会员连接和城市活动时，进入FDEClub；需要职业能力分析、作品集准备或招聘信息时，进入51FDE。四个入口围绕同一社区协作，但服务规则、申请条件与具体安排以对应站点为准。\"},{\"title\":\"共建成果回到可追溯的来源\",\"text\":\"社区官网发布品牌进展、生态合作与行业活动索引；方法正文保留在知识平台，交流与会员信息保留在俱乐部，岗位与成长内容保留在人才平台。跨站导读保留来源、日期与适用场景，避免重复搬运造成版本冲突。\"}]},\"open\":{\"name\":\"FDEOpen · FDE前线\",\"domain\":\"FDEOpen.com\",\"url\":\"https://fdeopen.com\",\"role\":\"开放知识与技术实践平台\",\"title\":\"FDE前线｜FDE开放知识、企业AI案例与技术实践\",\"description\":\"FDEOpen是FDE中国社区的开放知识与技术实践平台。阅读FDE知识百科、企业AI案例与工程方法，使用开源项目、Skills和实践资料。\",\"keywords\":[\"FDE开放知识\",\"FDE企业AI案例\",\"Agent工程实践\",\"RAG\",\"FDE开源项目\"],\"links\":[{\"label\":\"开放知识文档\",\"path\":\"/docs\"},{\"label\":\"企业AI案例\",\"path\":\"/cases\"},{\"label\":\"开源项目\",\"path\":\"/projects\"},{\"label\":\"动手实践\",\"path\":\"/practice\"}],\"guideTitle\":\"从公开案例走向可验收的技术实践\",\"guide\":[{\"title\":\"把案例拆成可以验证的工程问题\",\"text\":\"阅读企业AI案例时，先记录业务背景、原始流程、输入数据、输出要求和指标口径。公开材料中的效果数字应保留来源，不能直接当作新项目的承诺。FDEOpen重点沉淀案例解释、技术方法、评测思路和实践材料，让读者能够复核方法而不只复述结论。\"},{\"title\":\"用小型实践建立交付证据\",\"text\":\"从开源项目或Skills中选择最小可用组件，准备能覆盖正常、异常及边界条件的样本，记录输入、输出、人工复核与失败原因。将过程整理为可运行说明、评测结果及适用限制。需要职业表达时，可把实践成果带到51FDE，进一步整理作品集与岗位能力证据。\"},{\"title\":\"把问题带到交流，把来源留在知识页\",\"text\":\"技术讨论可通过FDEClub寻找同方向实践者；企业级需求和跨站合作从FDE中国社区进入。其他站点引用本站内容时，优先保留简要结论并链接到具体案例或方法页，帮助读者获得持续更新的原始资料。\"}]},\"club\":{\"name\":\"FDEClub\",\"domain\":\"FDEClub.net\",\"url\":\"https://fdeclub.net\",\"role\":\"会员、专家人脉与行业交流平台\",\"title\":\"FDEClub｜FDE会员、专家人脉与行业交流\",\"description\":\"FDEClub是FDE中国社区的会员、专家人脉与行业交流平台。连接城市伙伴、企业实践者与专业人才，围绕真实业务问题开展交流与共建。\",\"keywords\":[\"FDE会员\",\"FDE专家交流\",\"FDE行业交流\",\"FDE城市活动\",\"FDE人脉\"],\"links\":[{\"label\":\"会员计划\",\"path\":\"/membership\"},{\"label\":\"专家协作\",\"path\":\"/experts\"},{\"label\":\"城市共建\",\"path\":\"/cities\"},{\"label\":\"行业活动\",\"path\":\"/events\"}],\"guideTitle\":\"从行业交流建立可信的专业协作\",\"guide\":[{\"title\":\"带着具体问题参与交流\",\"text\":\"交流前可以准备一段业务背景、已经尝试的方案、当前障碍与希望获得的帮助。FDEClub围绕会员、专家人脉、城市伙伴与行业活动建立连接。公开资料说明参与方式，具体活动、专家可用时间与会员权益以相应页面确认的安排为准。\"},{\"title\":\"用经验与责任边界评估协作\",\"text\":\"选择交流对象或项目伙伴时，关注其公开案例、实际承担的职责、工程交付经验与适用行业。活动中分享的观点不自动构成咨询承诺；如果进入付费或企业合作，应进一步约定交付范围、数据权限、验收方式与双方责任。\"},{\"title\":\"把交流连接到知识和人才入口\",\"text\":\"需要完整技术说明时回到FDEOpen的原始知识页；希望系统转型、整理项目经历或寻找岗位时进入51FDE；涉及社区级合作与生态信息则由FDE中国社区承接。俱乐部发布交流主题、活动信息与协作指南，不复制完整技术教程或岗位库。\"}]},\"talent\":{\"name\":\"51FDE\",\"domain\":\"51FDE.net\",\"url\":\"https://51fde.net\",\"role\":\"人才发展、职业转型与招聘服务平台\",\"title\":\"51FDE｜FDE人才发展、职业转型与招聘服务\",\"description\":\"51FDE是FDE中国社区的人才发展、职业转型与招聘服务平台。通过能力测评、学习路线、实战课程和作品集，连接FDE人才与企业岗位需求。\",\"keywords\":[\"FDE人才发展\",\"FDE职业转型\",\"FDE招聘\",\"FDE学习路线\",\"FDE作品集\"],\"links\":[{\"label\":\"职业能力测评\",\"path\":\"/assessment\"},{\"label\":\"FDE学习路线\",\"path\":\"/roadmap\"},{\"label\":\"实战课程\",\"path\":\"/courses\"},{\"label\":\"FDE招聘机会\",\"path\":\"/jobs\"}],\"guideTitle\":\"从能力差距到可以展示的岗位证据\",\"guide\":[{\"title\":\"从已有经验选择转型路径\",\"text\":\"研发、产品、交付和行业业务人员的起点不同。先梳理过去承担过的业务问题、系统工作和沟通责任，再对照目标岗位识别需要补足的能力。51FDE的测评与学习路线用于形成学习参考，实际招聘要求以企业发布信息为准。\"},{\"title\":\"把学习成果组织成作品集\",\"text\":\"作品集应说明问题、约束、技术方案、本人贡献、评测和交付结果。需要公开技术材料与练习时，可引用FDEOpen的具体方法页，再补上自己的实现过程和验证记录。避免把课程示例或团队全部成果直接描述为个人独立交付。\"},{\"title\":\"连接岗位、导师交流与持续成长\",\"text\":\"准备求职时，把作品集对应到岗位职责，核实岗位状态、发布主体与申请渠道。需要同行反馈或专家交流，可进入FDEClub；需要了解社区品牌、企业AI转型与行业活动，可进入FDE中国社区。人才平台重点维护成长方法、课程信息、岗位与人才服务。\"}]}}}"
+    }
+  },
+  "mobile": [
+    {
+      "route": "/",
+      "width": 390,
+      "scroll": 390,
+      "client": 390
+    },
+    {
+      "route": "/ecosystem",
+      "width": 390,
+      "scroll": 390,
+      "client": 390
+    },
+    {
+      "route": "/",
+      "width": 320,
+      "scroll": 320,
+      "client": 320
+    },
+    {
+      "route": "/ecosystem",
+      "width": 320,
+      "scroll": 320,
+      "client": 320
+    }
+  ],
+  "userAgents": [
+    {
+      "userAgent": "Googlebot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "bingbot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "Baiduspider",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "GPTBot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "OAI-SearchBot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "ChatGPT-User",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "ClaudeBot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "PerplexityBot",
+      "status": 200,
+      "readable": true
+    },
+    {
+      "userAgent": "Google-Extended",
+      "status": 200,
+      "readable": true
+    }
+  ],
+  "errors": [],
+  "sitemapRoutes": [
+    {
+      "url": "https://fdeclub.net",
+      "status": 200,
+      "canonical": "https://fdeclub.net",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/events",
+      "status": 200,
+      "canonical": "https://fdeclub.net/events",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/enterprise",
+      "status": 200,
+      "canonical": "https://fdeclub.net/enterprise",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/membership",
+      "status": 200,
+      "canonical": "https://fdeclub.net/membership",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/experts",
+      "status": 200,
+      "canonical": "https://fdeclub.net/experts",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/about",
+      "status": 200,
+      "canonical": "https://fdeclub.net/about",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/partners",
+      "status": 200,
+      "canonical": "https://fdeclub.net/partners",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/ecosystem",
+      "status": 200,
+      "canonical": "https://fdeclub.net/ecosystem",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/book",
+      "status": 200,
+      "canonical": "https://fdeclub.net/book",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/privacy",
+      "status": 200,
+      "canonical": "https://fdeclub.net/privacy",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/terms",
+      "status": 200,
+      "canonical": "https://fdeclub.net/terms",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/beijing",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/beijing",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/shanghai",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/shanghai",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/hangzhou",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/hangzhou",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/shenzhen",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/shenzhen",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/chengdu",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/chengdu",
+      "noindex": false
+    },
+    {
+      "url": "https://fdeclub.net/cities/qingdao",
+      "status": 200,
+      "canonical": "https://fdeclub.net/cities/qingdao",
+      "noindex": false
+    }
+  ],
+  "privatePage": {
+    "route": "/admin",
+    "status": 200,
+    "noindex": true
+  }
+}

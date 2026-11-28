@@ -1,6 +1,9 @@
+import { isIndexable } from "./ecosystem";
 import type { Metadata } from "next";
-export const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL || "https://fdeclub.net";
+export const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://fdeclub.net"
+).replace(/\/$/, "");
+export const isSearchIndexable = () => isIndexable("club", siteUrl);
 export function metadata(
   title: string,
   description: string,

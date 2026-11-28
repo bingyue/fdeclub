@@ -1,0 +1,14 @@
+{
+  "checkedAt": "2026-11-28",
+  "cssFiles": 13,
+  "changedCss": [],
+  "withdrawnPreparatoryFiles": {
+    "/Volumes/ExtSSD/Github/fde-china/ecosystem/brand.json": true,
+    "/Users/admin/Documents/Github/fdeopen/docs/ecosystem-verification/online-before.json": true
+  },
+  "preexistingClubFilesPreserved": [
+    "public/icon.svg",
+    "src/app/theme.css",
+    "src/components/header.tsx"
+  ]
+}

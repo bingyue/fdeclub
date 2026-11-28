@@ -1,0 +1,54 @@
+▲ Next.js 16.4.6 (webpack)
+- Environments: .env.local
+✓ Running next.config.ts took 867ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.8s
+  Running TypeScript ...
+  Finished TypeScript in 2.5s ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/22) ...
+  Generating static pages using 9 workers (5/22) 
+  Generating static pages using 9 workers (10/22) 
+  Generating static pages using 9 workers (16/22) 
+✓ Generating static pages using 9 workers (22/22) in 293ms
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)                          Revalidate  Expire
+┌ ○ /                                        1m      1y
+├ ○ /_not-found
+├ ƒ /.well-known/fde-ecosystem.json
+├ ○ /about
+├ ƒ /admin
+├ ƒ /api/admin/action
+├ ƒ /api/admin/export
+├ ƒ /api/applications
+├ ƒ /api/auth
+├ ƒ /api/events/[id]
+├ ƒ /api/health
+├ ƒ /api/internal/maintenance
+├ ƒ /auth/callback
+├ ○ /book
+├ ○ /cities                                  1m      1y
+├ ƒ /cities/[slug]
+├ ○ /ecosystem
+├ ○ /enterprise
+├ ○ /events                                  1m      1y
+├ ƒ /events/[slug]
+├ ○ /experts
+├ ƒ /llms.txt
+├ ƒ /login
+├ ○ /membership
+├ ○ /partners
+├ ○ /privacy
+├ ƒ /robots.txt
+├ ƒ /sitemap.xml
+└ ○ /terms
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://fdeopen.com/knowledge",
+    "status": 200,
+    "title": [
+      "FDE前线 · 企业AI转型与智能体产业媒体"
+    ],
+    "h1": []
+  },
+  {
+    "url": "https://fdeopen.com/docs",
+    "status": 200,
+    "title": [
+      "开放文档 · FDE前线"
+    ],
+    "h1": [
+      "开放文档"
+    ]
+  },
+  {
+    "url": "https://fdeopen.com/practice",
+    "status": 200,
+    "title": [
+      "动手实践 · FDE前线"
+    ],
+    "h1": [
+      "把案例读成一次实践"
+    ]
+  },
+  {
+    "url": "https://fdechina.ai/enterprise",
+    "status": 200,
+    "title": [
+      "企业 AI 落地服务｜FDE中国社区"
+    ],
+    "h1": [
+      "不是再做一个 Demo，<br/>而是让 AI 进入真实业务。"
+    ]
+  },
+  {
+    "url": "https://fdechina.ai/events",
+    "status": 200,
+    "title": [
+      "FDE峰会｜FDE中国社区"
+    ],
+    "h1": [
+      "FDE峰会"
+    ]
+  },
+  {
+    "url": "https://www.ccf.org.cn/Focus/2026-11-19/950144.shtml",
+    "status": 200,
+    "title": [
+      ""
+    ],
+    "h1": []
+  }
+]

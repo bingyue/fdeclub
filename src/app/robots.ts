@@ -1,12 +1,15 @@
 import type { MetadataRoute } from "next";
-import { siteUrl } from "@/lib/seo";
+import { siteUrl, isSearchIndexable } from "@/lib/seo";
+export const dynamic = "force-dynamic";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: {
       userAgent: "*",
-      allow: "/",
-      disallow: ["/admin", "/api/", "/login", "/auth/"],
+      allow: isSearchIndexable() ? "/" : undefined,
+      disallow: !isSearchIndexable()
+        ? "/"
+        : ["/admin", "/api/", "/login", "/auth/"],
     },
-    sitemap: `${siteUrl}/sitemap.xml`,
+    sitemap: isSearchIndexable() ? `${siteUrl}/sitemap.xml` : undefined,
   };
 }
